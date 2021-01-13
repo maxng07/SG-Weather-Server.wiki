@@ -2,6 +2,7 @@ Welcome to the SG-Weather-Server wiki!
 
 ## Weather Update 
 
+![](https://github.com/maxng07/SG-Weather-Server/blob/main/img/weather.png)
 
 Provides weather information based on Town, data shown includes 
 * 2-Hour Weather Forecast obtained from Meteorological Service Singapore
